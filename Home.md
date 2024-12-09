@@ -1,0 +1,1 @@
+Welcome to my repository, here I will post projects that I complete. I currently have no projects, however as of spring 2025 I will have multiple. I am currently working on a simple tic tac toe game in C++.
